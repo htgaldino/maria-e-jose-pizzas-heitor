@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maria-e-jose-pizzas.edgeone.dev/sitemap.xml
